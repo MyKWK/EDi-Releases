@@ -1,0 +1,40 @@
+<p align="center">
+  <img src="cover.png" width="100%" alt="EDi · Markdown">
+</p>
+
+<p align="center">
+  <a href="../../README.md">简体中文</a> &nbsp;·&nbsp; <a href="zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="en.md">English</a> &nbsp;·&nbsp; <a href="ja.md">日本語</a> &nbsp;·&nbsp; <strong>한국어</strong><br>
+  <a href="es.md">Español</a> &nbsp;·&nbsp; <a href="fr.md">Français</a> &nbsp;·&nbsp; <a href="de.md">Deutsch</a> &nbsp;·&nbsp; <a href="pt.md">Português</a> &nbsp;·&nbsp; <a href="ru.md">Русский</a>
+</p>
+
+<h3 align="center">하나의 Markdown 파일에서 작성하고 미리 보기</h3>
+
+<p align="center">
+  <a href="https://github.com/MyKWK/EDi-Releases/releases/latest/download/EDi-macOS-arm64.dmg"><strong>↓ Mac용 다운로드 · DMG</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/MyKWK/EDi-Releases/releases/latest">릴리스 노트</a> &nbsp;·&nbsp;
+  <a href="https://github.com/MyKWK/EDi-Releases/releases/latest/download/EDi-macOS-arm64.dmg.sha256">SHA-256</a>
+  <br>
+  <sub>macOS 26+ &nbsp; · &nbsp; Apple Silicon &nbsp; · &nbsp; arm64</sub>
+</p>
+
+> **설치 전 확인 사항**　이 DMG 버전은 로컬 문서 보관함을 사용하며 iCloud 동기화를 지원하지 않습니다. 앱에 임시 서명만 적용되어 있고 Apple 공증을 받지 않아 처음 열 때 macOS가 실행을 차단할 수 있습니다.
+
+DMG를 열고 `edi.app`을 응용 프로그램 폴더로 드래그하세요. iCloud 동기화 버전을 사용 중이라면 기존 앱을 그대로 유지하세요.
+
+## 첫 문서 작성하기
+
+<kbd>⌘</kbd> <kbd>N</kbd> &nbsp; **새 문서 만들기**
+
+줄 맨 앞에 `/`를 입력해 이미지, LaTeX 수식, Mermaid 다이어그램을 삽입하세요. 수식과 다이어그램은 오프라인에서도 표시됩니다.
+
+<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> &nbsp; **편집과 미리 보기 전환**
+
+현재 문서에서 바로 레이아웃을 확인하고 한 번 더 눌러 이어서 작성하세요.
+
+<kbd>⌘</kbd> <kbd>K</kbd> &nbsp; **현재 프로젝트 검색**
+
+검색어를 입력하고 결과를 선택한 뒤 Return 키를 누르면 해당 구절로 이동합니다. Shift 키를 두 번 눌러도 검색을 열 수 있습니다.
+
+## 선택 기능인 AI 문장 다듬기
+
+AI는 기본적으로 꺼져 있습니다. 모델을 설정한 뒤 문장을 선택해 수정을 요청할 수 있습니다. 기본적으로 문맥을 파악할 수 있도록 선택한 서비스에 문서 전체를 전송합니다. 선택한 부분만 보낼 수도 있습니다. 사용자가 확인한 뒤에만 변경 사항이 적용됩니다.
