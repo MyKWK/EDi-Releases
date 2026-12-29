@@ -1,13 +1,16 @@
 <p align="center">
-  <img src="cover.png" width="100%" alt="EDi · Markdown">
-</p>
-
-<p align="center">
   <a href="../../README.md">简体中文</a> &nbsp;·&nbsp; <a href="zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="en.md">English</a> &nbsp;·&nbsp; <a href="ja.md">日本語</a> &nbsp;·&nbsp; <strong>한국어</strong><br>
   <a href="es.md">Español</a> &nbsp;·&nbsp; <a href="fr.md">Français</a> &nbsp;·&nbsp; <a href="de.md">Deutsch</a> &nbsp;·&nbsp; <a href="pt.md">Português</a> &nbsp;·&nbsp; <a href="ru.md">Русский</a>
 </p>
 
-<h3 align="center">하나의 Markdown 파일에서 작성하고 미리 보기</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark.webp">
+  <img src="light.webp" width="100%" alt="EDi · 하나의 Markdown 파일에서 작성하고 미리 보기">
+</picture>
+
+<p align="center">
+  <sub><a href="light.webp">낮</a> &nbsp; / &nbsp; <a href="dark.webp">밤</a> &nbsp; · &nbsp; 표지와 애니메이션은 Mac의 오프스크린 화면에 디자인 시안의 유리 효과를 합성한 것입니다.</sub>
+</p>
 
 <p align="center">
   <a href="https://github.com/MyKWK/EDi-Releases/releases/latest/download/EDi-macOS-arm64.dmg"><strong>↓ Mac용 다운로드 · DMG</strong></a> &nbsp;·&nbsp;
@@ -21,7 +24,14 @@
 
 DMG를 열고 `edi.app`을 응용 프로그램 폴더로 드래그하세요. iCloud 동기화 버전을 사용 중이라면 기존 앱을 그대로 유지하세요.
 
-## 첫 문서 작성하기
+## 하나의 Markdown 파일에서 작성하고 미리 보기
+
+<p align="center">
+  <a href="coast.webp"><img src="coast.webp" width="49%" alt="그림과 인용문, 체크리스트를 담은 바닷가 일지"></a>
+  <a href="tides.webp"><img src="tides.webp" width="49%" alt="수식과 표로 정리한 조수 관측 기록"></a>
+  <br>
+  <sub>Mac 읽기 화면입니다. 스크린샷을 누르면 원본 크기로 볼 수 있습니다.</sub>
+</p>
 
 <kbd>⌘</kbd> <kbd>N</kbd> &nbsp; **새 문서 만들기**
 
@@ -31,9 +41,25 @@ DMG를 열고 `edi.app`을 응용 프로그램 폴더로 드래그하세요. iCl
 
 현재 문서에서 바로 레이아웃을 확인하고 한 번 더 눌러 이어서 작성하세요.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="format-still.webp">
+  <img src="format.gif" width="100%" alt="떠 있는 서식 막대 위로 포인터를 움직이면 아이콘이 살짝 올라옵니다">
+</picture>
+
+<p align="center"><sub>떠 있는 서식 막대 위로 포인터를 움직이면 아이콘이 살짝 올라옵니다 &nbsp; · &nbsp; <a href="format-still.webp">정지 화면</a></sub></p>
+
+## ‘潮声’으로 파도 소리가 담긴 구절 찾기
+
 <kbd>⌘</kbd> <kbd>K</kbd> &nbsp; **현재 프로젝트 검색**
 
 검색어를 입력하고 결과를 선택한 뒤 Return 키를 누르면 해당 구절로 이동합니다. Shift 키를 두 번 눌러도 검색을 열 수 있습니다.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="search-still.webp">
+  <img src="search.webp" width="100%" alt="‘潮声’을 입력하면 본문이 흐려지고 검색 결과를 선택하면 해당 구절로 이동합니다">
+</picture>
+
+<p align="center"><sub>‘潮声’을 입력하면 본문이 흐려지고 검색 결과를 선택하면 해당 구절로 이동합니다 &nbsp; · &nbsp; <a href="search-still.webp">정지 화면</a></sub></p>
 
 ## 선택 기능인 AI 문장 다듬기
 

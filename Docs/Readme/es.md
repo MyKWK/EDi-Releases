@@ -1,13 +1,16 @@
 <p align="center">
-  <img src="cover.png" width="100%" alt="EDi · Markdown">
-</p>
-
-<p align="center">
   <a href="../../README.md">简体中文</a> &nbsp;·&nbsp; <a href="zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="en.md">English</a> &nbsp;·&nbsp; <a href="ja.md">日本語</a> &nbsp;·&nbsp; <a href="ko.md">한국어</a><br>
   <strong>Español</strong> &nbsp;·&nbsp; <a href="fr.md">Français</a> &nbsp;·&nbsp; <a href="de.md">Deutsch</a> &nbsp;·&nbsp; <a href="pt.md">Português</a> &nbsp;·&nbsp; <a href="ru.md">Русский</a>
 </p>
 
-<h3 align="center">Escribe y consulta la vista previa en el mismo archivo Markdown</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark.webp">
+  <img src="light.webp" width="100%" alt="EDi · Escribe y consulta la vista previa en el mismo archivo Markdown">
+</picture>
+
+<p align="center">
+  <sub><a href="light.webp">Día</a> &nbsp; / &nbsp; <a href="dark.webp">Noche</a> &nbsp; · &nbsp; La portada y las animaciones combinan vistas de Mac renderizadas fuera de pantalla con el efecto de cristal del diseño.</sub>
+</p>
 
 <p align="center">
   <a href="https://github.com/MyKWK/EDi-Releases/releases/latest/download/EDi-macOS-arm64.dmg"><strong>↓ Descargar para Mac · DMG</strong></a> &nbsp;·&nbsp;
@@ -21,7 +24,14 @@
 
 Abre el DMG y arrastra `edi.app` a Aplicaciones. Si ya usas una versión con sincronización de iCloud, conserva la app que tienes instalada.
 
-## Tu primer documento
+## Escribe y consulta la vista previa en el mismo archivo Markdown
+
+<p align="center">
+  <a href="coast.webp"><img src="coast.webp" width="49%" alt="Diario de la costa con ilustración, cita y lista de tareas"></a>
+  <a href="tides.webp"><img src="tides.webp" width="49%" alt="Observaciones de la marea con una ecuación y una tabla"></a>
+  <br>
+  <sub>Vista de lectura en Mac. Abre las capturas para verlas a tamaño completo.</sub>
+</p>
 
 <kbd>⌘</kbd> <kbd>N</kbd> &nbsp; **Crear un documento**
 
@@ -31,9 +41,25 @@ Escribe `/` al principio de una línea para insertar una imagen, una fórmula de
 
 Comprueba el diseño sin salir del documento. Vuelve a pulsar el atajo para seguir escribiendo.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="format-still.webp">
+  <img src="format.gif" width="100%" alt="Los iconos se elevan al pasar el puntero por la barra de formato flotante">
+</picture>
+
+<p align="center"><sub>Los iconos se elevan al pasar el puntero por la barra de formato flotante &nbsp; · &nbsp; <a href="format-still.webp">Imagen fija</a></sub></p>
+
+## Encuentra un pasaje por el sonido de la marea
+
 <kbd>⌘</kbd> <kbd>K</kbd> &nbsp; **Buscar en el proyecto actual**
 
 Escribe una frase, selecciona un resultado y pulsa Retorno para ir al pasaje. También puedes pulsar Mayús dos veces para abrir la búsqueda.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="search-still.webp">
+  <img src="search.webp" width="100%" alt="Al buscar «潮声», el texto se difumina. Elige un resultado para volver al pasaje.">
+</picture>
+
+<p align="center"><sub>Al buscar «潮声», el texto se difumina. Elige un resultado para volver al pasaje. &nbsp; · &nbsp; <a href="search-still.webp">Imagen fija</a></sub></p>
 
 ## Revisión opcional con IA
 
