@@ -20,9 +20,9 @@
   <sub>macOS 26+ &nbsp; · &nbsp; Apple Silicon &nbsp; · &nbsp; arm64</sub>
 </p>
 
-> **安裝前請留意**　此 DMG 只使用本機文件庫，不支援 iCloud 同步。App 採用臨時簽署，尚未經過 Apple 公證，macOS 可能會阻止首次開啟。
+> **iCloud 同步**　使用同一 Apple 帳號並開啟 iCloud 雲碟後，EDi 會自動同步專案與文件。
 
-開啟 DMG，將 `edi.app` 拖到「應用程式」資料夾。如果你正在使用支援 iCloud 同步的版本，請保留原有的 App。
+首次安裝或從 0.3.0 升級時，開啟 DMG，將 `edi.app` 拖到「應用程式」。從 0.4.0 起，按一下側邊欄左下角的下載圖示即可檢查更新。安裝後會重新開啟目前文件，還原閱讀位置與選取範圍。
 
 ## 在同一份 Markdown 文件中寫作與預覽
 

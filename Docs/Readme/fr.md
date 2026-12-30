@@ -20,9 +20,9 @@
   <sub>macOS 26+ &nbsp; · &nbsp; Apple Silicon &nbsp; · &nbsp; arm64</sub>
 </p>
 
-> **Avant l’installation**　Cette version DMG utilise une bibliothèque locale sans synchronisation iCloud. L’app possède une signature ad hoc et n’a pas été notariée par Apple. macOS peut bloquer sa première ouverture.
+> **Synchronisation iCloud**　Connectez-vous au même compte Apple et activez iCloud Drive pour synchroniser automatiquement vos projets et documents.
 
-Ouvrez le DMG et faites glisser `edi.app` dans Applications. Si vous utilisez déjà une version avec synchronisation iCloud, conservez l’app installée.
+Pour une première installation ou une mise à jour depuis la version 0.3.0, ouvrez le DMG et faites glisser `edi.app` dans Applications. Dès la version 0.4.0, cliquez sur l’icône de téléchargement en bas à gauche de la barre latérale pour rechercher les mises à jour. Après l’installation, EDi rouvre le document et rétablit votre position de lecture et votre sélection.
 
 ## Rédigez et prévisualisez votre texte dans un même fichier Markdown
 
